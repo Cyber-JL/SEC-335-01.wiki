@@ -1,16 +1,16 @@
 
-Types of Security Assessments
-Vulnerability scanning/assessemt (fastest)
-Identifies potential vulnerabilities
-Identify and fix potential vulnerabilities
-Penetration testing(fast)
-Identifies and exploits vulnerabilities to verify
-Identify and fix proven vulnerabilities
-Not trying to evade detection
-Red teaming(slow and quite)
-Attempts to evade detection
-Adversary emulation(slow, quite, and more)
-Attempts to emulate a specific adversary/threat
+## Types of Security Assessments
+- Vulnerability scanning/assessemt (fastest)
+   - Identifies potential vulnerabilities
+   - Identify and fix potential vulnerabilities
+- Penetration testing(fast)
+   - Identifies and exploits vulnerabilities to verify
+   - Identify and fix proven vulnerabilities
+   - Not trying to evade detection
+- Red teaming(slow and quite)
+   - Attempts to evade detection
+- Adversary emulation(slow, quite, and more)
+   - Attempts to emulate a specific adversary/threat
 Transparent vs Opaque Box Testing
 Transparent Box
 AKA White Box, Open Box
