@@ -1,5 +1,5 @@
 ## Class Notes
-[[Module 1 Passive Recon]]
+### [[Module 1 Passive Recon]]
 
 ***
 
