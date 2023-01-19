@@ -11,6 +11,7 @@
    - Attempts to evade detection
 - Adversary emulation(slow, quite, and more)
    - Attempts to emulate a specific adversary/threat
+
 Transparent vs Opaque Box Testing
 Transparent Box
 AKA White Box, Open Box
