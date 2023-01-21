@@ -1,4 +1,3 @@
-
 ## Types of Security Assessments
 - Vulnerability scanning/assessemt (fastest)
    - Identifies potential vulnerabilities
