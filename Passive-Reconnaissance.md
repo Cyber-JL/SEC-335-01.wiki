@@ -15,8 +15,8 @@ When conducting passive reconnaissance the information you want to gather is as 
 
 ***
 Tools for passive reconnaissance
-1. Internet Search Engines
-   1. Google search engine: [google.com](http://google.com/)
+## Internet Search Engines
+  - ### Google search engine: [google.com](http://google.com/)
     - google dorking
         - intitle:
         - inurl:
@@ -31,14 +31,15 @@ Tools for passive reconnaissance
         - weather:
         - related:
         - link:
-   1. Shodan online scanner: [shodan.io](http://shodan.io/)
+  - ### Shodan online scanner: [shodan.io](http://shodan.io/)
      - an online tool that scans the internet
 
       ![2023-01-21 13_09_10-CHAPTER 4_ Internet Information Gathering _ Kali Linux Penetration Testing Bible](https://user-images.githubusercontent.com/70959569/213880953-b2fed18a-fa5e-4faa-a28b-efc355353558.png)
 
    1. DuckDuckGo search engine: [duckduckgo.com](http://duckduckgo.com/)
-1. Kali Linux
-   1. Whois Database
+
+## Kali Linux
+  - ### Whois Database
 
             $whois [domain]
        - the command will output: 
@@ -49,12 +50,12 @@ Tools for passive reconnaissance
            - Domain expiry date
            - NS (Name Servers) servers
 
-   1. TheHarvester
+  - ### TheHarvester
       -  email accounts, subdomain names, virtual hosts, open ports / banners, and employee names related to a domain
 
        ![2023-01-21 13_18_59-theharvester _ Kali Linux Tools](https://user-images.githubusercontent.com/70959569/213881326-cb17286b-07f5-4e39-b550-cb72646dc45d.png)
 
-   1. DMitry
+  - ### DMitry
      - Run a domain whois lookup (w), an IP whois lookup (i), retrieve Netcraft info (n), search for subdomains (s), search for email addresses (e), do a TCP port scan (p), and save the output to example.txt (o) for the domain example.com:
     
      ![2023-01-21 13_20_24-dmitry _ Kali Linux Tools](https://user-images.githubusercontent.com/70959569/213881396-78179fb0-65f7-4b4b-8ac5-78a5f266f7c1.png)
