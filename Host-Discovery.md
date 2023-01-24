@@ -6,8 +6,7 @@ bash
 for i in $(seq 1 50)
 do
     echo "10.0.5."$1
-    ping -c 1 10.0.5.$i | grep "64 bytes"
-done
+    ping -c 1 10.0.5.$i | grep -E '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}'
 ```
 
 fping:
@@ -26,7 +25,7 @@ nmap -sn -oG - 10.0.5.2-50 | grep Up | cut -d ' ' -f 2 > sweep5.txt
 ```
 
 ## Reflection
-It took me some time to figure out how to get the ping command to only show just the ip addresses. I had gotten it so that the output would go into a file using the ping command, then I thought about how grep could be used to help by using grep to search for "64 bytes" and pull the information after that.
+It took me some time to figure out how to get the ping command to only show just the ip addresses. I had gotten it so that the output would go into a file using the ping command, then I thought about how grep could be used to help by using grep to search for "64 bytes" and pull the information after that. Bu that didnt quite work so I looked at the grep man page and saw that the option -E would allow me to extract using Regex and so I then made it so the it could pull any ip using ranges in regex.
 
 For fping it was very similar to ping however fping was easier because the options used -q, -a, and -g were all already built into fping it just took some time, playing, and researching around to figure out which were the write options.
 
