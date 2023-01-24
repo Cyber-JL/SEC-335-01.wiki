@@ -1,8 +1,5 @@
-## Lab Notes
 
-
-***
-## Tool Notes
+## Tech Journal Notes
 ### [[Passive Reconnaissance]]
   - #### [Internet Search Engines](https://github.com/jude-lindale/SEC-335-01-Eth.-Hacking-Pen.-Testing/wiki/Passive-Reconnaissance#internet-search-engines)
       - [google](https://github.com/jude-lindale/SEC-335-01-Eth.-Hacking-Pen.-Testing/wiki/Passive-Reconnaissance#google-search-engine-googlecom)
