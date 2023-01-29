@@ -1,0 +1,8 @@
+## Lab 2.1, 2.2 - Port Scanning 2
+ In Lab 2.1 the focus was on just the kali box using the command prompt, Wireshark, nmap, and writing a bash file to run a port scan. Essentially creating a less capable version of nmap. The script itself was fairly simple however the challenge was to add in some sort of error checking as well as enhancing results. For that I just used the logic that I learned in python and turn the script into an if statement. Then we were tasked with running simple nmap scans to be able to see what was happening when running a scan by using wireshark to see the traffic.
+
+In Lab 2.2 the focus extended to both the kali and windows boxes. Starting with running a simple ping from kali to windows with didnt work and from windows to kali which did work. From there we used nmap to scan the windows box on various ports to get information about the windows box. Deliverable 2. caused some issues which was scanning the windows box on port 3389. To solve the issue I made sure rdp was allowed on windows, the proper ports were allowed, and the remote desktop service(s) were enabled. 
+
+NOTE TO SELF REMEMBER TO USE SUDO!!!!! 
+
+The following task was to install remmina on kali and rdp into the windows box which worked flawlusly. After that the following tasks were to run port scans from kali to the windows box using different nmap flags and scanning different ports to provide version and service information, version detection, script scanning, and tracerroute. As well as opening more ports on the windows box.
