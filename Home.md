@@ -15,4 +15,6 @@
 
 ### [[Nmap]]
 
+### [[DNS Zone Transfer]]
+
 ### [[Lab Reflection]]
