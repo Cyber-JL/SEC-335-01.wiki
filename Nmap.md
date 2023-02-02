@@ -58,4 +58,11 @@
 ### -sC
 `nmap -sV -sC [IP Address]`
 
+## DNS Resolution and Enumeration
+- The DNS port 53, can be used in nmap to identify DNS servers
+### --dns-servers
+- this tag is used to specify a dns server 
+### -sL 
+- the sL flag is used to when providing a list to targets to scan
+
 
