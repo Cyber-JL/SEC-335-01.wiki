@@ -47,6 +47,12 @@
 
 ## [Reflection](https://github.com/jude-lindale/SEC-335-01/wiki/Lab-Reflection)
 
+## DNS Enumeration and Resolution
+
+### [nmap]
+### [nslookup]
+### [powershell]
+
 
 
 
