@@ -49,8 +49,8 @@
 
 ## DNS Enumeration and Resolution
 ### [nmap](https://github.com/jude-lindale/SEC-335-01/wiki/Nmap)
-### [nslookup]()
-### [powershell]()
+### [nslookup](https://github.com/jude-lindale/SEC-335-01/wiki/nslookup)
+### [powershell](https://github.com/jude-lindale/SEC-335-01/wiki/powershell)
 
 
 
