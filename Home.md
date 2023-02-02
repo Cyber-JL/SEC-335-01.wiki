@@ -13,12 +13,16 @@
 
 ### [[Host Discovery]]
 
-### [[Nmap]]
-
 ### [[DNS Zone Transfer]]
-
-### [[DNS Subdomains Tools]]
 
 ### [[DNS Enumeration]]
 
 ### [[Lab Reflection]]
+
+***
+
+# tools
+### [[Nmap]]
+### [[nslookup]]
+### [[powershell]]
+### [[DNS Subdomains Tools]]
