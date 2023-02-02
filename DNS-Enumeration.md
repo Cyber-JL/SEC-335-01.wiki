@@ -45,7 +45,7 @@
 
        cat zt.txt | grep -E '[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}\.[0-9]{1,3}' | awk {'print $1","$5'} | grep -v ";" 
 
-
+## [Reflection](https://github.com/jude-lindale/SEC-335-01/wiki/Lab-Reflection)
 
 
 
