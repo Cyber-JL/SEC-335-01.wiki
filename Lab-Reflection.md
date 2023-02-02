@@ -6,3 +6,6 @@ In Lab 2.2 the focus extended to both the kali and windows boxes. Starting with 
 NOTE TO SELF REMEMBER TO USE SUDO!!!!! 
 
 The following task was to install remmina on kali and rdp into the windows box which worked flawlusly. After that the following tasks were to run port scans from kali to the windows box using different nmap flags and scanning different ports to provide version and service information, version detection, script scanning, and tracerroute. As well as opening more ports on the windows box.
+
+## Lab 3.1 and 3.2
+In these labs the focus was on DNS Enumeration and Resolution. These labs required the use of bash, nmap, nslookup, and powershell to preform the tasks detailed in the lab. This lab pushed my understanding of the commands and tools used by requiring the use of grep and cut alongside the initial command which is not something that I have a lot of exposure to.  I found the in-class activity to be the most challenging out of all of the labs due to the use of bash and myself not being very perficient in it. 
