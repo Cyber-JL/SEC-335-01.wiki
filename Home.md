@@ -17,6 +17,8 @@
 
 ### [[DNS Enumeration]]
 
+### [[Exploiting Cupcake]]
+
 ### [[Lab Reflection]]
 
 ***
