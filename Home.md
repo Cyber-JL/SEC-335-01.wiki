@@ -15,6 +15,7 @@
 ### [[DNS Enumeration]]
 ### [[Exploiting Cupcake]]
 ### [[Password Guessing]]
+### [[Breaking into Kali]]
 ### [[Lab Reflection]]
 
 ***
