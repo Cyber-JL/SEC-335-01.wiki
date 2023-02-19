@@ -24,3 +24,6 @@
 ### [[nslookup]]
 ### [[powershell]]
 ### [[DNS Subdomains Tools]]
+### [[CEWL]]
+### [[rsmangler]]
+### [[Hydra]]
