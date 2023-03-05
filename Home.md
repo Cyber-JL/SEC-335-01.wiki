@@ -16,6 +16,7 @@
 ### [[Exploiting Cupcake]]
 ### [[Password Guessing]]
 ### [[Breaking into Kali]]
+### [[Password Cracking]]
 ### [[Lab Reflection]]
 
 ***
