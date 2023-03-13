@@ -17,6 +17,7 @@
 ### [[Password Guessing]]
 ### [[Breaking into Kali]]
 ### [[Password Cracking]]
+### [[Exploiting pippin]]
 ### [[Lab Reflection]]
 
 ***
