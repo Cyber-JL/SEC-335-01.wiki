@@ -19,6 +19,7 @@
 ### [[Password Cracking]]
 ### [[Exploiting pippin]]
 ### [[Weevely]]
+### [[Reverse Shell]]
 ### [[Lab Reflection]]
 
 ***
