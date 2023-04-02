@@ -20,6 +20,7 @@
 ### [[Exploiting pippin]]
 ### [[Weevely]]
 ### [[Reverse Shell]]
+### [[Exploiting Gloin]]
 ### [[Lab Reflection]]
 
 ***
