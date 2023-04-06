@@ -51,9 +51,13 @@
        
        # this command finds files with -u=s and can be used to filter all writable files by
        find / -perm -u=s -type f 2>/dev/null
+
        # OR
+
        find / -user root -perm -4000 2>/dev/null
+
        # this command finds files with -o=w and can be used to filter all writable files by groups/users
        find /etc -perm -o=w -type f 2>/dev/null
+
        # this find command filters out proc and sys as it will provide a lot of noise and false positives and finds a world writable file
        find / -not -path "/proc/*" -not -path "/sys/*" -type f -perm -o=w 2>/dev/null
