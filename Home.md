@@ -21,6 +21,7 @@
 ### [[Weevely]]
 ### [[Reverse Shell]]
 ### [[Exploiting Gloin]]
+### [[ Linux - Permission Vulnerabilities]]
 ### [[Lab Reflection]]
 
 ***
