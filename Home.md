@@ -22,6 +22,7 @@
 ### [[Reverse Shell]]
 ### [[Exploiting Gloin]]
 ### [[ Linux - Permission Vulnerabilities]]
+### [[Exploiting nancurunir]]
 ### [[Lab Reflection]]
 
 ***
