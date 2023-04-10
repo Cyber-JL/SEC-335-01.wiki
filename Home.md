@@ -28,6 +28,7 @@
 ***
 
 # tools
+### [[Metasploit]]
 ### [[Nmap]]
 ### [[nslookup]]
 ### [[powershell]]
