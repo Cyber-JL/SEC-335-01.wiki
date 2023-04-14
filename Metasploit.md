@@ -43,6 +43,7 @@
    - Firewalls and IDS can influence which payloads are effective.
 
 - With the root credentials obtained, Metasploit is used to obtain a foothold. By uploading the exploit into Metasploit, setting the username and credentials to the ones that were used to login to phpmyadmin, and setting the target ip and the ip of the machine being used the exploit is able to be ran.
+![image](https://user-images.githubusercontent.com/70959569/232115604-fdacbc21-028a-41a0-8baa-63e8afcd789f.png)
 
 ![image](https://user-images.githubusercontent.com/70959569/230743607-9bec3222-4659-4e39-90bf-90456d2abce1.png)
 
@@ -50,10 +51,20 @@
 1. run searchsploit with the name and number correlated with the exploit in exploit db
 2. as root create the file path the correlates with the searchsploit results in `~/.msf#/modules/exploits/` in the case `~/.msf#/modules/exploits/php/webapps`and put the exploit file in the directory
 3. use the `updatedb` command to load the exploit into the exploit database for Metasploit
-4. use the `search` command to look for the exploit by its number
-5. use the `use` command with the path to the exploit to load it
-6. fill in the needed information in this case `set USERNAME`, `set PASSWORD`, `set RHOST`, and `set LHOST`
-7. use the `exploit` command to run the exploit
+4. run `sudo msfconsole` to launch metasploit
+7. use the `search` command to look for the exploit by its number
+6. running `options` will tell you the options that can be used with the exploit
+8. use the `use` command with the path to the exploit to load it
+9. fill in the needed information in this case `set USERNAME`, `set PASSWORD`, `set RHOST`, and `set LHOST`
+10. use the `exploit` command to run the exploit
+11. using `sessions -1` show the exploit session information
+12. using `getuid` will show more session information
+13. using `shell` opens a shell
+14. while using the shell other commands can be run such as what is in the image below to have a more interactive shell
+15. while exploiting something you can also install other exploits onto your host system that can be uploaded to the target through metasploit using the `upload` command and the path to the exploit on the host system and the path to store the exploit on the target
+
+![image](https://user-images.githubusercontent.com/70959569/232117185-d8b80403-5448-4ab3-b396-642212768419.png)
+
 
 - Once exploited the shell command can be used to give access and run commands as seen below.
 
